@@ -1,6 +1,9 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="212" height="40" viewBox="0 0 212 40" role="img" aria-label="Deploy to Suave apps">
-  <title>Deploy to Suave apps</title>
-  <rect width="212" height="40" rx="8" fill="#e8590c"/>
-  <path d="M20 26 L28 14 L36 26 Z" fill="#fff"/>
-  <text x="46" y="25.5" fill="#fff" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" font-weight="600">Deploy to Suave apps</text>
+<svg xmlns="http://www.w3.org/2000/svg" width="244" height="44" viewBox="0 0 244 44" role="img" aria-label="Deploy to Suave apps">
+<title>Deploy to Suave apps</title>
+<rect x="0.5" y="0.5" width="243" height="43" rx="9" fill="#1f2126" stroke="#3a3d44"/>
+<g transform="translate(11 9) scale(0.40625)"><rect x="4" y="4" width="16" height="16" rx="3.6" fill="#26B6B4"/><rect x="24" y="4" width="16" height="16" rx="3.6" fill="#F26722"/><rect x="44" y="4" width="16" height="16" rx="3.6" fill="#F26722"/><rect x="4" y="24" width="16" height="16" rx="3.6" fill="#26B6B4"/><rect x="24" y="24" width="16" height="16" rx="3.6" fill="#F26722"/><rect x="44" y="24" width="16" height="16" rx="3.6" fill="#26B6B4"/><rect x="4" y="44" width="16" height="16" rx="3.6" fill="#F26722"/><rect x="24" y="44" width="16" height="16" rx="3.6" fill="#F26722"/><rect x="44" y="44" width="16" height="16" rx="3.6" fill="#26B6B4"/></g>
+<text x="48" y="27.5" font-family="'Montserrat','Avenir Next','Segoe UI',Helvetica,Arial,sans-serif" font-size="15" font-weight="600" fill="#ffffff" textLength="68" lengthAdjust="spacingAndGlyphs">Deploy to</text>
+<text x="124" y="27.5" font-family="'Montserrat','Avenir Next','Segoe UI',Helvetica,Arial,sans-serif" font-size="15" font-weight="600" letter-spacing="1.5" fill="#F26722" textLength="58" lengthAdjust="spacingAndGlyphs">SUAVE</text>
+<rect x="187" y="12" width="44" height="20" rx="10" fill="#26B6B4"/>
+<text x="209" y="26.5" text-anchor="middle" font-family="'Montserrat','Avenir Next','Segoe UI',Helvetica,Arial,sans-serif" font-size="13" font-weight="600" fill="#ffffff" textLength="32" lengthAdjust="spacingAndGlyphs">apps</text>
 </svg>
