@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="212" height="40" viewBox="0 0 212 40" role="img" aria-label="Deploy to Suave apps">
+  <title>Deploy to Suave apps</title>
+  <rect width="212" height="40" rx="8" fill="#e8590c"/>
+  <path d="M20 26 L28 14 L36 26 Z" fill="#fff"/>
+  <text x="46" y="25.5" fill="#fff" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" font-weight="600">Deploy to Suave apps</text>
+</svg>

@@ -2,6 +2,10 @@
 
 Three small web apps in F#, ready to fork and deploy to [Suave apps](https://suaveapps.com), the hosting for [Suave](https://suave.io) web apps.
 
+[![Deploy to Suave apps](.github/deploy-button.svg)](https://github.com/new?template_owner=SuaveIO&template_name=suave-apps-starter)
+
+The button makes your own copy of this repository on GitHub. Then follow steps 2 to 4 below to deploy it.
+
 | App | What it is | File |
 |---|---|---|
 | **links** | Your own links page: a picture, a line about you, your links. | [`apps/links/`](apps/links) |
