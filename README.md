@@ -45,6 +45,10 @@ dotnet build
 
 To serve it locally, add a `Program.fs` after `App.fs` with `Suave.Web.startWebServer Suave.Web.defaultConfig App.app` and run it with `dotnet run`. Don't commit that file: on Suave apps the platform starts the server.
 
+## More apps
+
+- [Suave shop](https://github.com/SuaveIO/suave-shop): an online shop with Stripe Checkout, stock kept in the app's SQL database, and pictures in your own bucket. It deploys in one click too.
+
 ## More
 
 - [Docs](https://suaveapps.com/docs): writing, deploying and running apps.
